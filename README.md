@@ -32,10 +32,3 @@ python3 metehan_stipple.py altin
 ```
 
 Renkler: `altin`, `turkuaz`, `kizil`, `gumus`, `beyaz`.
-
-## Kaynaklar ve lisans
-
-- **Orhun satırları:** İngilizce Vikipedi, "Old Turkic script" maddesi (`scripts/orhun-satirlar.txt`).
-- **Mete Han büstü fotoğrafı:** Vikiçizer, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Bundan türeyen `metehan-*` görselleri de CC BY-SA 4.0 lisanslıdır.
-- **Kül Tigin:** Gemini ile üretildi. İkinci turda (`kultigin2-*`) Wikimedia Commons'taki Kül Tigin başı fotoğrafları referans alındı (CC BY-SA 4.0 ve CC0).
-- **Balbal fotoğrafı ve geri kalan her şey:** depo sahibine ait. Kod ve diğer görseller [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ile paylaşılır.
