@@ -19,16 +19,3 @@ Pınarbaşı Türklük Anıtı'ndaki Mete Han büstünden noktalı gravür.
 Gemini ile üretildi; 1920×1080 asıldan 4K'ya büyütüldü.
 
 ![Kül Tigin](onizleme/kultigin.jpg)
-
-## Kendin üret
-
-Gereken: Python 3, `numpy`, `Pillow`, Noto Sans Old Turkic yazı tipi (`/usr/share/fonts/noto/NotoSansOldTurkic-Regular.ttf`).
-
-```bash
-cd scripts
-python3 balbal_duvar.py turkuaz            # 1920×1080
-SS=4 python3 balbal_duvar.py turkuaz 4k.png  # 3840×2160
-python3 metehan_stipple.py altin
-```
-
-Renkler: `altin`, `turkuaz`, `kizil`, `gumus`, `beyaz`.
